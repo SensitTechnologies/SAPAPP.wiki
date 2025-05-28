@@ -1,4 +1,3 @@
-## Supported Hardware
 
 ### Microcontrollers
 - **Texas Instruments** MSP430
