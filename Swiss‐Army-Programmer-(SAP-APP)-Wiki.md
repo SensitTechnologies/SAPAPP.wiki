@@ -7,8 +7,3 @@ The **Swiss-Army Programmer (SAP) Application** streamlines firmware uploading b
 **SENSIT Technologies** specializes in the development of **gas leak detection equipment**. The company has introduced advanced solutions to streamline manufacturing processes, enhancing efficiency in firmware programming.
 
 ---
-
-## Additional Resources
-For full documentation, visit the **official Swiss-Army Programmer Wiki**:
-
-🔗 **[Click here to open the wiki](#)**
