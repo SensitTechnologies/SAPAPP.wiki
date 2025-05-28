@@ -1,4 +1,3 @@
-## Getting Started
 
 ### Step 1: Launching the Application
 1. Power on the **Windows tablet** running the SAP application.
