@@ -1,4 +1,3 @@
-# Swiss-Army Programmer Wiki
 
 ## Welcome to the Swiss-Army Programmer Wiki
 The **Swiss-Army Programmer (SAP) Application** streamlines firmware uploading by integrating complex configurations into an automated process. Developed using **C#** and **Windows Presentation Foundation (WPF)**, it ensures compatibility across multiple **Printed Circuit Boards (PCBs)**.
