@@ -1,24 +1,9 @@
-## Supported Hardware
+## Introduction
+### Swiss-Army Programmer Overview
+The Swiss-Army Programmer (SAP) Application streamlines firmware uploading by integrating complex configurations into an automated process.
+Developed using C# and Windows Presentation Foundation (WPF), it ensures compatibility across multiple Printed Circuit Boards (PCBs).
 
-### Microcontrollers
-- **Texas Instruments** MSP430
-- **Microchip** ATmega
-- **STMicroelectronics** STM32
-- **Ezurio** BL654 Series Bluetooth/NFC Module
-- **Texas Instruments** Battery Fuel Gauges
-
-### Programming & Debugging Tools
-- MSP-FET
-- MSP-GANG
-- MPLAB PICkit 5
-- MPLAB ICE 4
-- MPLAB ICD 5
-- STLINK-V3MINIE
-- STLINK-V3SET
-- Arduino UNO R3
-
----
-
+## Technician Guide
 ### Step 1: Launching the Application
 1. Power on the **Windows tablet** running the SAP application.
 2. Open the **Swiss-Army Programmer** from the desktop or start menu.
@@ -43,7 +28,26 @@
 2. Click the **Start button** to initiate the firmware upload process.
 3. Monitor the **progress bar** for real-time feedback.
 4. If necessary, click **Stop** to halt the upload.
+---
+## Hardware Requirements
 
+### Supported Microcontrollers
+- **Texas Instruments** MSP430
+- **Microchip** ATmega
+- **STMicroelectronics** STM32
+- **Ezurio** BL654 Series Bluetooth/NFC Module
+- **Texas Instruments** Battery Fuel Gauges
+
+### Required Hardware & Debugging Tools:
+- MSP-FET for MSP43 microcontrollers
+- Microchip avrispmk2 for Microchip ATmega microcontrollers
+- Arduino UNO R3 for Ti Fuel Gauges
+---
+
+## Resources
+
+For full documentation, visit the official Swiss-Army Programmer Wiki:
+https://github.com/SensitTechnologies/SAPAPP/wiki
 ---
 
 
