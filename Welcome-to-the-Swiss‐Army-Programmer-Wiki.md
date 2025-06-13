@@ -29,19 +29,23 @@ Developed using C# and Windows Presentation Foundation (WPF), it ensures compati
 3. Monitor the **progress bar** for real-time feedback.
 4. If necessary, click **Stop** to halt the upload.
 ---
-## Hardware Requirements
+## Requirements
 
 ### Supported Microcontrollers
 - **Texas Instruments** MSP430
 - **Microchip** ATmega
 - **STMicroelectronics** STM32
-- **Ezurio** BL654 Series Bluetooth/NFC Module
 - **Texas Instruments** Battery Fuel Gauges
 
 ### Required Hardware & Debugging Tools:
-- MSP-FET for MSP43 microcontrollers
+- MSP-FET for MSP430 microcontrollers
 - Microchip avrispmk2 for Microchip ATmega microcontrollers
 - Arduino UNO R3 for Ti Fuel Gauges
+
+### Required Software:
+- TI Uniflash for MSP430 microcontrollers
+- STM32 Cube Programmer for STM32 microcontrollers
+- AVRDUDE for Microchip Atmega microcontrollers
 ---
 
 ## Resources
