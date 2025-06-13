@@ -3,20 +3,18 @@
 The Swiss-Army Programmer (SAP) Application streamlines firmware uploading by integrating complex configurations into an automated process.
 Developed using C# and Windows Presentation Foundation (WPF), it ensures compatibility across multiple Printed Circuit Boards (PCBs).
 
-## Technician Guide
+## User Guide
 ### Step 1: Launching the Application
-1. Power on the **Windows tablet** running the SAP application.
-2. Open the **Swiss-Army Programmer** from the desktop or start menu.
-3. The main dashboard will display various options for configuration.
+Open the **Swiss-Army Programmer** from the desktop or start menu.
 
-### Step 2: Selecting the Product & PCB
+### Step 2: Selecting the Product & Part Board
 1. Locate the **Product dropdown menu** on the interface.
-2. Select the desired **product category** from the available options.
-3. Choose the correct **Printed Circuit Board (PCB)** configuration using the second dropdown.
+2. Select the desired **product** from the available options.
+3. Choose the correct title for the **Printed Circuit Board (PCB)** firmware you would like to flash using the second dropdown.
 4. Confirm selection before proceeding.
 
 ### Step 3: USB Microcontroller Interfacing
-1. **Connect the programming tool via USB**:
+1. **Connect the Circuit Board to the Computer**:
    - **MSP430 PCBs** → Use **MSP-FET Programming Tool**.
    - **Microchip ATMega** → Use **Atmel AVR ISP Mk2 Programming Tool**.
 2. Confirm that the device is recognized by the SAP application.
