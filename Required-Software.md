@@ -1,0 +1,5 @@
+For flashing certain microcontrollers, **SAP APP is designed to integrate with other programs** in order to function.
+
+* For downloading to STM32 based microcontrollers - see our page on [Integrating STM32 Cube Programmer](https://github.com/SensitTechnologies/SAPAPP/wiki/Integrating-STM32-Cube-Programmer-with-the-Swiss-Army-Programmer) with the Swiss Army Programmer.
+* For downloading to AVR based microcontrollers - see our page on [Integrating AVRDUDE](https://github.com/SensitTechnologies/SAPAPP/wiki/Integrating-AVRDUDE-with-the-Swiss-Army-Programmer) with the Swiss Army Programmer.
+* For downloading to MSP430 microcontrollers - see our page on [Integrating TI Uniflash](https://github.com/SensitTechnologies/SAPAPP/wiki/Integrating-TI-Uniflash-with-the-Swiss-Army-Programmer) with the Swiss Army Programmer.
