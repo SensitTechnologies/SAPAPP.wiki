@@ -30,4 +30,4 @@ Luckily, other people have solved the driver problem and there are free solution
 * In the file browser, navigate to the AVRDUDE executable and click open
 * Click “Ok” on the window
 
-AVRDUDE is not configured for use with the SAP APP
+AVRDUDE is now configured for use with the SAP APP
