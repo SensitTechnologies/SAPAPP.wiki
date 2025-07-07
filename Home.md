@@ -8,5 +8,5 @@ Developed using C# and Windows Presentation Foundation (WPF), it ensures compati
 
 To get started, see some of our recommended pages:
 * [Quick Start Guide](https://github.com/SensitTechnologies/SAPAPP/wiki/Quick-Start-Guide)
-* [Hardware Requirements]()
+* [Hardware Requirements](https://github.com/SensitTechnologies/SAPAPP/wiki/Hardware-Requirements)
 * [Software Requirements](https://github.com/SensitTechnologies/SAPAPP/wiki/Software-Requirements)
